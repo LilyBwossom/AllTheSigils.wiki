@@ -2,7 +2,7 @@
 
 A Combination of Another custom sigil mod, Extra Sigils and AnthonysSigils. Currently at... 150+ new or tweaked vanilla sigils. Do note, this pack has some negative Sigils in it. However there are way more good sigils than bad. 
 
-The GUID of this mod is "ATS".
+The GUID of this mod is: "ATS".
 
 ## Cards
 
