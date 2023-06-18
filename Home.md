@@ -22,7 +22,6 @@ A Combination of Another custom sigil mod, Extra Sigils and AnthonysSigils. Curr
 
 |Icon|Sigil Name|Power Level|Description|Notes|
 |-|:-:|:-:|:-:|:-:|
-
 |<img align="center" src="https://raw.githubusercontent.com/Memez4Life7/AllTheSigils/master/Artwork/Lily/Act1/bond.png">|**Bond**|2|Any creatures adjacent to [creature] will gain either +1 attack or +1 health, depending on which stat it is closest to.||
 |<img align="center" src="https://raw.githubusercontent.com/Memez4Life7/AllTheSigils/master/Artwork/Lily/Act1/short.png">|**Short**|0|[creature] will not be blocked by an opposing creature bearing the airborn sigil.||
 |<img align="center" src="https://raw.githubusercontent.com/Memez4Life7/AllTheSigils/master/Artwork/Lily/Act1/tribe_attack.png">|**Tribe Attack**|3|While [creature] is on the board, all other cards on your side of the board of the same tribe will gain +1 attack.||
