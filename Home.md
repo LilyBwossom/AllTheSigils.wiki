@@ -15,7 +15,7 @@ The GUID of this mod is "ATS".
 |-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |<img align="center" src="https://raw.githubusercontent.com/Memez4Life7/AllTheSigils/master/Artwork/Void/void_Caustic_Puddle.png">|**Acid Puddle**|*Free*|0|1|Sharp Quills|*None*|Terrain|Caustic||
 |<img align="center" src="https://raw.githubusercontent.com/Memez4Life7/AllTheSigils/master/Artwork/Void/void_Jack.png">|**Jackalope**|2<img align="center" src="https://tinyurl.com/2h32echh">|2|2||Hooved||Draw Jackalope||
-|<img align="center" src="https://raw.githubusercontent.com/Memez4Life7/AllTheSigils/master/Artwork/Anthony/chicken.png">|**Chicken**|*Free*|1|1|Chicken|*None*||Transform Chicken (Loose Cannon), Transform Chicken (Enemy Only)||
+|<img align="center" src="https://raw.githubusercontent.com/Memez4Life7/AllTheSigils/master/Artwork/Anthony/YisusChickenPortrait.png">|**Chicken**|*Free*|1|1|Chicken|*None*||Transform Chicken (Loose Cannon), Transform Chicken (Enemy Only)||
 
 </details>
 
