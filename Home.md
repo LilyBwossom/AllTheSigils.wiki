@@ -18,5 +18,3 @@ The GUID of this mod is "ATS".
 |<img align="center" src="https://raw.githubusercontent.com/Memez4Life7/AllTheSigils/master/Artwork/Anthony/YisusChickenPortrait.png">|**Chicken**|*Free*|1|1|Chicken|*None*||Transform Chicken (Loose Cannon), Transform Chicken (Enemy Only)||
 
 </details>
-
-C:\Users\Tobias\AppData\Roaming\Thunderstore Mod Manager\DataFolder\Inscryption\profiles\ownmods\BepInEx\plugins\Lily-ATS\Wiki/wiki.txt
