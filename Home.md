@@ -1,4 +1,5 @@
 # AllTheSigils
+
 A combination of Another custom sigil mod, Extra Sigils and AnthonysSigils. Currently at 175+ new sigils.
 
 The GUID of this mod is "ATS".
