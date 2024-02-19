@@ -214,7 +214,9 @@ The GUID of this mod is "ATS".
 
 <details>
 <summary>List of Sigils (Click to Expand)</summary>
+
 |Special Ability Name|Description|Notes|
 |-|:-:|:-:|
 |ChangePortraitWhenMerged|When a card bearing this special ability gains a sigil, it will change its portrait to its alternate portrait.||
+
 </details>
