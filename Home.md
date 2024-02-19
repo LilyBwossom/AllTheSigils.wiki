@@ -209,3 +209,12 @@ The GUID of this mod is "ATS".
 |<img align="center" src="https://raw.githubusercontent.com/Memez4Life7/AllTheSigils/master/Artwork/ATS/Act1/choreo_right.png">|**Choreography**|0|On activation [creature] will cycle through: don't move, move left and move right. At the end of the owner's turn [creature] will move in the chosen way.||
 
 </details>
+
+## Sigils
+
+<details>
+<summary>List of Sigils (Click to Expand)</summary>
+|Special Ability Name|Description|Notes|
+|:-:|:-:|:-:|
+|ChangePortraitWhenMerged|When a card bearing this special ability gains a sigil, it will change its portrait to its alternate portrait.||
+</details>
