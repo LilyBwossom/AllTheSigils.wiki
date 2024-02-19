@@ -210,7 +210,7 @@ The GUID of this mod is "ATS".
 
 </details>
 
-## Sigils
+## Special Abilities
 
 <details>
 <summary>List of Sigils (Click to Expand)</summary>
